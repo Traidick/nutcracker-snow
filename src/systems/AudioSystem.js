@@ -1,13 +1,13 @@
-import { LEVELS } from '../config/level.js';
+﻿import { LEVELS } from '../config/level.js';
 
-const MUSIC_VOLUME = 0.24;
+const MUSIC_VOLUME = 0.35;
 const EFFECTS_VOLUME = 0.65;
 
 const AUDIO_PATH = `${import.meta.env.BASE_URL}assets/audio/`;
 
 const MUSIC = [
   'music_menu',
-  'music_level',
+
   'music_boss',
 ];
 
@@ -77,6 +77,7 @@ function preloadAudio(scene) {
       continue;
     }
 
+    if (key === 'music_menu') { scene.load.audio(key, AUDIO_PATH + 'warm-christmas-tale.mp3'); continue; }
     scene.load.audio(key, [
       `${AUDIO_PATH}${key}.ogg`,
       `${AUDIO_PATH}${key}.mp3`,
@@ -437,7 +438,7 @@ export function withAudio(SceneClass) {
       }
 
       if (key === 'GameScene') {
-        setMusic(this, 'music_level');
+        setMusic(this, 'music_menu');
       }
 
       if (key === 'BossScene') {

@@ -1,3 +1,4 @@
+import { installIconHud } from '../systems/IconHud.js';
 import Phaser from 'phaser';
 
 import { LEVELS, TILE_SIZE } from '../config/level.js';
@@ -50,6 +51,7 @@ export default class GameScene extends Phaser.Scene {
     this.player.setDepth(3);
 
     this.createInterface();
+    installIconHud(this);
 
     const layout = {
       x: MAP_X,

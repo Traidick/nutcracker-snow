@@ -48,3 +48,6 @@ Optimize-Nutcracker-Android.cjs
 
 .vscode/
 .idea/
+
+Fix-Nutcracker-HUD.cjs
+public/assets/audio/warm-christmas-tale.mp3

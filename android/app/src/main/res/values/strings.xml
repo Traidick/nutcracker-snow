@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nutcracker</string>
+    <string name="title_activity_main">Nutcracker</string>
+    <string name="package_name">com.nutcracker.snow</string>
+    <string name="custom_url_scheme">com.nutcracker.snow</string>
+</resources>
